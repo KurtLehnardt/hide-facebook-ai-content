@@ -1,0 +1,13 @@
+{
+    "manifest_version": 3,
+    "name": "Hide Facebook AI Content",
+    "version": "1.0.0",
+    "description": "Hides Facebook posts, comments and cards labeled as AI content.",
+    "content_scripts": [
+      {
+        "matches": ["*://*.facebook.com/*"],
+        "js": ["content.js"],
+        "run_at": "document_idle"
+      }
+    ]
+}
